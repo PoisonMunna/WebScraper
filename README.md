@@ -1,8 +1,8 @@
 # 🌐 Professional Web Scraper  
 
-[![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)](https://python.org)  
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)  
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)]()  
+[![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)](https://python.org)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)]()
 
 A powerful web scraping tool that extracts data from websites, monitors product prices, scrapes job listings, and sends email alerts. Perfect for price tracking, job hunting, and data collection.  
 
